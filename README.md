@@ -20,11 +20,17 @@ Por qué Servicios está deshabilitado hasta elegir un plan
 #Capturas
 
 #Inicio 
-<img width="1266" height="643" alt="WhatsApp Image 2026-12-03 at 8 04 59 PM" src="https://github.com/user-attachments/assets/ac0bea5b-efe3-44eb-a3ab-15c0ebb09e7e" />
+<img width="1266" height="643" alt="WhatsApp Image 2026-12-03 at 8 04 59 PM" src="https://github.com/user-attachments/assets/c1600776-4e02-4d2d-8b99-6b8b4aaf5b45" />
+
+
+
+
 
 #Mensaje de error
-<img width="787" height="582" alt="WhatsApp Image 2026-12-03 at 8 05 24 PM" src="https://github.com/user-attachments/assets/2a072217-5c6e-46a7-a5ad-7887139de72f" />
+<img width="787" height="582" alt="WhatsApp Image 2026-12-03 at 8 05 24 PM" src="https://github.com/user-attachments/assets/2a072217-5c6e-46a7-a5ad-7887139de72f"/>
+
+
+
 
 #proceso completo
-
-<img width="802" height="600" alt="WhatsApp Image 2026-12-03 at 8 06 22 PM" src="https://github.com/user-attachments/assets/98f54032-183c-4272-a4ef-3bd758bca7fb" />
+<img width="802" height="600" alt="WhatsApp Image 2026-12-03 at 8 06 22 PM" src="https://github.com/user-attachments/assets/98f54032-183c-4272-a4ef-3bd758bca7fb"/>
